@@ -1,0 +1,8 @@
+{
+  "name": "LogiTrack - Sistem Manajemen Kurir Terpadu",
+  "description": "Aplikasi manajemen logistik end-to-end mulai dari First Mile, Middle Mile, hingga Last Mile dengan fitur tracking real-time.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
